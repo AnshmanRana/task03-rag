@@ -1,0 +1,13 @@
+LOOPS IN C
+
+A loop repeats a block of code. A for loop is useful when the number of repetitions is known.
+
+Example:
+for (int i = 1; i <= 5; i++) {
+    printf("%d", i);
+}
+
+In a for loop, initialization runs first, the condition is checked before each repetition, and the update expression runs after each repetition. The loop above prints the numbers 1 to 5.
+
+A while loop repeats as long as its condition remains true. Make sure the loop condition can eventually become false, otherwise the loop may never stop.
+
