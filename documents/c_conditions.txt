@@ -1,0 +1,13 @@
+CONDITIONAL STATEMENTS IN C
+
+An if statement runs a block of code when its condition is true. An if-else statement selects between two blocks: the if block runs when the condition is true, and the else block runs when it is false.
+
+Example:
+if (marks >= 40) {
+    printf("Pass");
+} else {
+    printf("Fail");
+}
+
+The comparison operator >= means greater than or equal to. Conditions in C are written inside parentheses. Braces group the statements that belong to each branch.
+
